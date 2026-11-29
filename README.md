@@ -13,7 +13,7 @@
 
 ## Overview
 
-In rural Indonesia, labor migration, divorce, and maternal mortality increasingly shift primary toddler care onto grandmothers (*custodial grandparenting*). Because traditional parametric statistics lack statistical power in deep qualitative Small-$N$ studies ($N = 11$), this repository implements a **Mixed-Methods Computational Epidemiology** pipeline designed for peer-reviewed public health publication.
+In rural Indonesia, labor migration, divorce, and maternal mortality increasingly shift primary toddler care onto grandmothers (*custodial grandparenting*). Because traditional parametric statistics lack statistical power in deep qualitative Small-$N$ studies (N = 11), this repository implements a **Mixed-Methods Computational Epidemiology** pipeline designed for peer-reviewed public health publication.
 
 The analysis operationalizes three theoretical frameworks:
 * **WHO/UNICEF Nurturing Care Framework (NCF):** Good Health, Adequate Nutrition, Responsive Caregiving, Early Learning, and Security & Safety.
